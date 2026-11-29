@@ -1,0 +1,9 @@
+.button2{
+  background-color: hsl(17, 100%, 50%);
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
