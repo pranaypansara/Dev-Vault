@@ -1,6 +1,6 @@
 //props: read-only properties that are shared between components. A parent component can send data to a child component. <Component key=value />
 
-//propTypes: a mechanism that ensures that the passed value is the correct datatype. 
+//propTypes: a mechanism that ensures that the passed value is the correct datatype.
 
 //NOTE: propTypes are no longer available in newer React, use TypeScript dataTypes or zod validation to replace that
 
@@ -15,12 +15,12 @@ import UserGreeting from "./UserGreeting";
 function App() {
   return (
     <>
-      <Student name="Spongebob" age={30} isStudent={true}/>
-      <Student name="Patrick" age={42} isStudent={false}/>
+      <UserGreeting isLoggedIn={true} username="Mediocre" />
+
+      <Student name="Spongebob" age={30} isStudent={true} />
+      <Student name="Patrick" age={42} isStudent={false} />
       <Student />
       <Worker />
-
-      <UserGreeting isLoggedIn={true} username="Mediocre"/>
     </>
   );
 }
