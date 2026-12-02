@@ -10,6 +10,7 @@
 
 import Student from "./Students";
 import Worker from "./Worker";
+import UserGreeting from "./UserGreeting";
 
 function App() {
   return (
@@ -18,6 +19,8 @@ function App() {
       <Student name="Patrick" age={42} isStudent={false}/>
       <Student />
       <Worker />
+
+      <UserGreeting isLoggedIn={true} username="Mediocre"/>
     </>
   );
 }
