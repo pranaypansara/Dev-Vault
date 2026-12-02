@@ -6,6 +6,8 @@
 
 //default-prop: if a prop value is not passed in the component, use a default value. destructure the prop to use it, like in the Worker component here.
 
+//conditional rendering: allows you to control what gets rendered in your application based on certain conditions
+
 import Student from "./Students";
 import Worker from "./Worker";
 
