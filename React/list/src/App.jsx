@@ -1,7 +1,7 @@
 import List from "./List";
 
 function App() {
-  const list = [
+  const list1 = [
     { id: 1, name: "apple", calories: 95 },
     { id: 2, name: "orange", calories: 45 },
     { id: 3, name: "banana", calories: 105 },
@@ -19,8 +19,8 @@ function App() {
 
   return (
     <>
-      <List items={list} />
-      <List items={list2} />
+      {list1.length>0 && <List items={list1} />}
+      {list2.length>0 && <List items={list2} />}
     </>
   );
 }
