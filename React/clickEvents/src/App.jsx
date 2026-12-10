@@ -1,10 +1,13 @@
 //click event = An interaction when a user click on specific elements. we can respond to clicks by passing a callback to the onClick event handler.
 
-import button from "./button"
-function App(){
-  return(<>\
-    <Button></Button>
-  </>)
+import Button from "./button";
+
+function App() {
+  return (
+    <>
+      <Button></Button>
+    </>
+  );
 }
 
-export default App
+export default App;
