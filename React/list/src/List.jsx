@@ -23,11 +23,11 @@ function List(props) {
 
   return(
     <div>
-      <h3>All Items</h3>
-      <ol>{listItems}</ol>
+      <h3 className="list-category">All Items</h3>
+      <ol className="list-items">{listItems}</ol>
 
-      <h3>Low Cal Items</h3>
-      <ol>{LowCalItems}</ol>
+      <h3 className="list-category">Low Cal Items</h3>
+      <ol className="list-items">{LowCalItems}</ol>
     </div>
   );
 }
