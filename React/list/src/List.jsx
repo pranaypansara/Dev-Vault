@@ -9,6 +9,7 @@ function List() {
 
   //sorting the list
   fruits.sort((a, b) => a.name.localeCompare(b.name));
+  //numeric - fruits.sort((a, b) => a.calories-b.calories);
 
   const listItems = fruits.map((fruit) => (
     <li key={fruit.id}>
