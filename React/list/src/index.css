@@ -8,3 +8,16 @@
     border-radius: 5px;
     background-color: rgb(50, 235, 235);
 }
+
+.list-items li{
+    font-size: 2em;
+    list-style: square;
+    color: rgb(21, 73, 38);
+    text-align: center;
+    margin: 0;
+}
+
+.list-items li:hover{
+    cursor: pointer;
+    color: rgb(5, 136, 55);
+}
