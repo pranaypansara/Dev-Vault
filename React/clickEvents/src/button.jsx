@@ -11,11 +11,15 @@ function Button() {
     }
   };
 
+  const handleClick3 = (e) => (e.target.textContent = "ouch");
+
   return (
     <>
       <button onClick={handleClick}>Click me</button>
 
       <button onClick={() => handleClick2("Pranay")}>Click me too</button>
+
+      <button onDoubleClick={(e) => handleClick3(e)}>Clicke me three</button>
     </>
   );
 }
