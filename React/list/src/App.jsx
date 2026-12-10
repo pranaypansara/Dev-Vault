@@ -8,9 +8,19 @@ function App() {
     { id: 4, name: "coconut", calories: 159 },
     { id: 5, name: "pineapple", calories: 37 },
   ];
+
+  const list2 = [
+    { id: 1, name: "potatoes", calories: 110 },
+    { id: 2, name: "celery", calories: 15 },
+    { id: 3, name: "carrots", calories: 25 },
+    { id: 4, name: "corn", calories: 63 },
+    { id: 5, name: "broccoli", calories: 50 },
+  ];
+
   return (
     <>
       <List items={list} />
+      <List items={list2} />
     </>
   );
 }
