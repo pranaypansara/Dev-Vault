@@ -1,7 +1,18 @@
-import { useState } from "react"
+import { useState } from "react";
 
-function MyComponent(){
-    
+function MyComponent() {
+  const [name, setName] = useState();
+
+  const updateName = () => {
+    setName("Spongebob");
+  };
+
+  return (
+    <div>
+      <p>Name: {name}</p>
+      <button onClick={updateName}>Set Name</button>
+    </div>
+  );
 }
 
-export default MyComponent
+export default MyComponent;
