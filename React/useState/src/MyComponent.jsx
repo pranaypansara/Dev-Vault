@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 function MyComponent() {
-  const [name, setName] = useState();
+  const [name, setName] = useState("Guest");
 
   const updateName = () => {
     setName("Spongebob");
