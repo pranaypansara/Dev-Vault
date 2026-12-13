@@ -17,14 +17,14 @@ function CounterComponent() {
 
   return (
     <div className="counter-container">
-      <p className="count-display">Counter: {cnt}</p>
-      <button className="counter-button" onClick={decrement}>
+      <p className="count-display">{cnt}</p>
+      <button className="count-button" onClick={decrement}>
         Decrement
       </button>
-      <button className="counter-button" onClick={reset}>
+      <button className="count-button" onClick={reset}>
         Reset
       </button>
-      <button className="counter-button" onClick={increment}>
+      <button className="count-button" onClick={increment}>
         Increment
       </button>
     </div>
