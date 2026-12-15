@@ -5,6 +5,7 @@ function MyComponent(){
     const [name, setName] = useState("Guest");
     const [quantity, setQuantity] = useState(1);
     const [comment, setComment] = useState("");
+    const [payment, setPayment] = useState("")
 
     function handleNameChange(event){
         setName(event.target.value);
@@ -18,6 +19,10 @@ function MyComponent(){
         setComment(event.target.value);
     }
 
+    function handlePaymentChange(event){
+        setPayment(event.target.value);
+    }
+
     return(
         <div>
             <input value={name} onChange={handleNameChange} />
@@ -28,6 +33,13 @@ function MyComponent(){
 
             <textarea value={comment} onChange={handleCommentChange} placeholder="Enter delivery instructions"></textarea>
             <p>Comment: {comment}</p>
+
+            <select value={payment} onChange={handlePaymentChange}>
+                <option value="">Select an option</option>
+                <option value="Visa">Visa</option>
+                <option value="upi">upi</option>
+            </select>
+            <p>Payment type: {payment}</p>
         </div>
     )
 }
