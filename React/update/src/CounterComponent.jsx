@@ -4,11 +4,15 @@ function CounterComponent() {
   const [cnt, setCnt] = useState(0);
 
   const increment = () => {
+    //batching problem
+    setCnt(cnt + 1);
     setCnt(cnt + 1);
   };
 
   const decrement = () => {
-    setCnt(cnt - 1);
+    //using update function to solve batching problem
+    setCnt((c) => c - 1);
+    setCnt((c) => c - 1);
   };
 
   const reset = () => {
