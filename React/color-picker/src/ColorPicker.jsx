@@ -8,7 +8,7 @@ function ColorPicker() {
   }
 
   return (
-    <div className="color-picker-component">
+    <div className="color-picker-container">
       <h1>Color Picker</h1>
       <div className="color-display" style={{ backgroundColor: color }}>
         <p>Selected Color: {color}</p>
