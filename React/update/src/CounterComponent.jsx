@@ -16,7 +16,7 @@ function CounterComponent() {
   };
 
   const reset = () => {
-    setCnt(0);
+    setCnt((c) => (c = 0));
   };
 
   return (
