@@ -9,7 +9,13 @@ function ObjectUpdate() {
 
   return (
     <div>
-      
+      <p>
+        Your favourite car is: {car.year} {car.make}, {car.company}
+      </p>
+
+      <input type="number" value={car.year}/><br />
+      <input type="string" value={car.make}/><br />
+      <input type="string" value={car.model}/>
     </div>
   );
 }
