@@ -4,11 +4,13 @@
 //ex. setYear(arrow updater function)
 
 import CounterComponent from "./CounterComponent";
+import ObjectUpdate from "./ObjectUpdate";
 
 function App() {
   return (
     <>
       <CounterComponent></CounterComponent>
+      <ObjectUpdate></ObjectUpdate>
     </>
   );
 }
