@@ -1,4 +1,4 @@
-//spread operator: used to spread an object and change a value of its element
+//spread operator: used to spread an object and change a value of its element ex: ...c
 
 import { useState } from "react";
 
@@ -10,10 +10,14 @@ function ObjectUpdate() {
   });
 
   function handleYearChange(event) {
-    setCar((car) => ({ ...car, year: event.target.value }));
+    setCar((c) => ({ ...c, year: event.target.value }));
   }
-  function handleMakeChange(event) {}
-  function handleModelChange(event) {}
+  function handleMakeChange(event) {
+    setCar((c) => ({ ...c, make: event.target.value }));
+  }
+  function handleModelChange(event) {
+    setCar((c) => ({ ...c, model: event.target.value }));
+  }
 
   return (
     <div>
